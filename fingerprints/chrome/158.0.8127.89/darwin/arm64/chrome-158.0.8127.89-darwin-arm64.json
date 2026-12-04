@@ -1,0 +1,433 @@
+{
+  "captured_at": "2026-12-04T19:34:43.846191+00:00",
+  "config": {
+    "_comment": "Declarative config in curl-impersonate-compatible vocabulary",
+    "alpn": "h2,http/1.1",
+    "application_settings": true,
+    "cert_compression": "brotli",
+    "ciphers": "TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA:TLS_RSA_WITH_AES_128_GCM_SHA256:TLS_RSA_WITH_AES_256_GCM_SHA384:TLS_RSA_WITH_AES_128_CBC_SHA:TLS_RSA_WITH_AES_256_CBC_SHA",
+    "compress_certificate": true,
+    "curves": "X25519MLKEM768:x25519:secp256r1:secp384r1",
+    "ec_point_formats": "0",
+    "extended_master_secret": true,
+    "http2_pseudo_headers_order": "m,a,s,p",
+    "http2_settings": "1:65536;2:0;4:6291456;6:262144",
+    "http2_stream_weight": null,
+    "http2_window_update": 15663105,
+    "key_share_curves": "X25519MLKEM768:x25519",
+    "record_size_limit": null,
+    "session_ticket": true,
+    "sig_hashes": "unknown_0xeaea,unknown_0x0904,unknown_0x0905,unknown_0x0906,ecdsa_secp256r1_sha256,rsa_pss_rsae_sha256,rsa_pkcs1_sha256,ecdsa_secp384r1_sha384,rsa_pss_rsae_sha384,rsa_pkcs1_sha384,rsa_pss_rsae_sha512,rsa_pkcs1_sha512",
+    "tls_extension_order": null,
+    "tls_grease": true,
+    "tls_permute_extensions": true
+  },
+  "fingerprints": {
+    "akamai_h2": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+    "akamai_h2_hash": "52d84b11737d980aef856699f885ca86",
+    "ja3": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,18-51764-35-65281-10-13-43-16-65037-11-0-23-5-51-45-27-17613,4588-29-23-24,0",
+    "ja3_hash": "95e679673fb5f4363bf6f65ced50d761",
+    "ja4": "t13d1517h2_8daaf6152771_937be626dbce",
+    "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,44cd,ca34,fe0d,ff01_eaea,0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
+    "peetprint": {
+      "ALPN": [
+        "h2",
+        "http/1.1"
+      ],
+      "ALPS": true,
+      "CertCompression": [
+        "brotli"
+      ],
+      "Ciphers": [
+        "0xfafa",
+        "0x1301",
+        "0x1302",
+        "0x1303",
+        "0xc02b",
+        "0xc02f",
+        "0xc02c",
+        "0xc030",
+        "0xcca9",
+        "0xcca8",
+        "0xc013",
+        "0xc014",
+        "0x009c",
+        "0x009d",
+        "0x002f",
+        "0x0035"
+      ],
+      "EllipticCurvePointFormats": [
+        0
+      ],
+      "EllipticCurves": [
+        "0xdada",
+        "0x11ec",
+        "0x001d",
+        "0x0017",
+        "0x0018"
+      ],
+      "EncryptedClientHello": true,
+      "ExtendedMasterSecret": true,
+      "Extensions": [
+        "0x0a0a",
+        "0x0012",
+        "0xca34",
+        "0x0023",
+        "0xff01",
+        "0x000a",
+        "0x000d",
+        "0x002b",
+        "0x0010",
+        "0xfe0d",
+        "0x000b",
+        "0x0000",
+        "0x0017",
+        "0x0005",
+        "0x0033",
+        "0x002d",
+        "0x001b",
+        "0x44cd",
+        "0x4a4a"
+      ],
+      "KeyShareCurves": [
+        "0xdada",
+        "0x11ec",
+        "0x001d"
+      ],
+      "PSKKeyExchangeModes": [
+        1
+      ],
+      "Padding": false,
+      "RecordSizeLimit": null,
+      "RenegotiationInfo": true,
+      "SessionTicket": true,
+      "SignatureAlgorithms": [
+        "0xeaea",
+        "0x0904",
+        "0x0905",
+        "0x0906",
+        "0x0403",
+        "0x0804",
+        "0x0401",
+        "0x0503",
+        "0x0805",
+        "0x0501",
+        "0x0806",
+        "0x0601"
+      ],
+      "SupportedVersions": [
+        "0xcaca",
+        "0x0304",
+        "0x0303"
+      ],
+      "TLSVersion": "0x0303"
+    }
+  },
+  "http2": {
+    "initial_window_update_increment": 15663105,
+    "priority_frames": [],
+    "pseudo_header_order": [
+      "m",
+      "a",
+      "s",
+      "p"
+    ],
+    "request_header_order_sample": [
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "upgrade-insecure-requests",
+      "user-agent",
+      "accept",
+      "sec-fetch-site",
+      "sec-fetch-mode",
+      "sec-fetch-user",
+      "sec-fetch-dest",
+      "accept-encoding",
+      "accept-language",
+      "priority"
+    ],
+    "settings": [
+      [
+        "HEADER_TABLE_SIZE",
+        65536
+      ],
+      [
+        "ENABLE_PUSH",
+        0
+      ],
+      [
+        "INITIAL_WINDOW_SIZE",
+        6291456
+      ],
+      [
+        "MAX_HEADER_LIST_SIZE",
+        262144
+      ]
+    ],
+    "uses_extensible_priorities": false
+  },
+  "raw": {
+    "client_hello_hex": "16030107800100077c0303729497486f0251aff10adb013cfed9e25df6816edb798f7dc713e2908f375f67200fae01a9312892f91d1643f36b50ff5ec47da0cfe52dfaae6f666d913c2412460020fafa130113021303c02bc02fc02cc030cca9cca8c013c014009c009d002f0035010007130a0a000000120000ca3400ba00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f00230000ff01000100000a000c000adada11ec001d00170018000d001a0018eaea09040905090604030804040105030805050108060601002b000706caca030403030010000e000c02683208687474702f312e31fe0d00ba0000010001710020e93fb29028424547e0a33643e6dfeec4a8828203abab386a25d38985f9c748040090f1fd38f5b12b8a8dacb2e72bda21b355aafe44dfebe7fffc6dba062905ef15a395566b1cef3fd2294a5c0b0eed6ff44c18206620f9fc29c976daa62281a7d60d7f53a04c91c09f9cfaec09646b3c20de19d4c0e390be263f130365079ba08301b65b9b535b93448e1deda5d96cb4ef33ac8b82601d1020c85ff64bbfc098f21bb6a7da6327457a6b99e339182760f69b000b00020100000000160014000011636170747572652e6c6f63616c686f737400170000000500050100000000003304ef04eddada00010011ec04c0e8f6c1c143cd54637a126142ccb3b7817585277b55e76518fdac93e0a20646c0494840a89071817c078e0d04ad8accb7315768c6e772f28a38c86b0ec78901e59a7b6e78713ee37ff9b9100fb261ac4b8d95e684d55a5f7c8c58cb144eb4b00d82d16f1422277d511daf4943de98c36bbaca8d08a92dc61628e7a1d72b5fd3bb55660a55c2f3bd81c6b778344f87835e28d4aa9be125b18451b3cc7fb777bbb2b55280b28bf9238625bc595b26a78ec234c72536f21c711dba5375da0d4f47018a6790ce929c9ae562849c9e2a28985ac11a4ba0ab5ce4555e14ae9260a9d500861e43000339bdb566678f986d6ea5bc34cc02718174e20520b6283b3bcb7ee4cc44c504527ec44821506e02b402f12c2450194df2c15182d56ddeeb3eb96a8833d36da53c341b593b02a844c501a23da829bc41329f6843f7b9427144cdbaa7bbe78a0f10790d09a31df604a44af0282f12755a178061d42373a17711521caec37de1b19751a205341686fbfa945be492973c69abeaab46237945419a3c0451a8e08e99c1c35ce445fae5babda252efc9109a03c8664ca656e9821897c37879b5eb8a5dd165b19099165253b00cd1bddac6c177116f056b6eea9629944a9899dc4179a90075c01b9fbc49f1d81e425103179cc50e780fc4e50b92662a0dd274674abdfea613d4991000ca0bcbb16065e0c931578fd9ab97d3507bde792e2f5a5b0ad7953909324752ada60998defbaf8183314f23327de68eb316720f7b8e4b353530ea4dbf3c1410d19a34827a2f41a9e692708a6c364e877062163a663cca50405d3c0c80f4e7a924bc00c73ca7046148f0199b756a2a6317743bebc720cab740fc6aba587f2aa736cec07517ac177f512b9fe3b3736513cb47c0cfb39950868c6b92638152757c1066e9261d8e103e921133e2546de2185fc76c6304db7da8779fbf368dcbcbb3918c4d022a68c36986c12cc564243b1d1bbc67e715b536aa983493149450baeba367f06cef436336b5ae3302bc7f83c2e08a7d4e1c5c6526b5b90c29c9b2666e1292f82842afd6af3fba824bb4abd7b981308695a8550a5efb14655641952616c5539bc3c9738186601d66a5799a203cec3e0be9ab56928d5db629338ac050d38edb406f5ee697b3402e704935cecb0b63d6ccc48991769a7e7e7ca9369ca1b296c39cb64a83b339c1dc9323c6a48dc011cdf30432e771973c7f10a29c19a11333ca787071b3b05100e33845ed739696c7b1d5043b2a583909734a2ef9b480b7c68813c10fa0c340090298a97c69f1aaa471a5d4f4820a4708f60a5dfb045517780e7b689b49f9657288321419a444b802126463f657a75687b8cbe837389ca4f6c1ab38105e41e983a7b3816bfb586550998578043573bc33e5ad248930c1f00813eab6498abcde22ad6f4c0da0193ca1589aea0baf19821c150c2a04a12b95f582507940e7641cfd877963a09f60163e75c5925de0cf6a0511ee832abea23b9f28226a0b01a6d54d0a7b4e54649a3a86ad88c21ac058c61ccca93771c558402d5f3832597c9dc9a955c115271c42b714a9a2cdc60710b20f38265703e22616855010602973a11efd4cb03ca2a7de3c716d0a81f9a38be00016231427eb32d54bf3bb0253eeb26e155c8a82ec4d09e67c3b66bf06ff2772c3eb79597199c09e518729a8b285179d3d9e9eda9576848a40498233b9ec56001d0020cb79fb781f8e7b0487bfd9c5492383a32a2b0e4cd52dc9db1a22c299dab8c167002d00020101001b000302000244cd000500030268324a4a000100",
+    "client_hello_sha256": "10e6a537fd16cb8fcd962560070eab22c8fb2a40a27fbaca7fa9b6af96b9c543",
+    "first_headers_frame_hex": "0001fb01250000000180000000ff82419020eb4db6157a0e41d139d09b8f34d33f87049f63fc41a482369e95f64aead2363756684491679b08566d99031b8e01d234e740874148b1275ad1ffb8fe6f4f61e935b4ff3f7de0fe42dbdfcfd29fce93a57858bb60ea93f9fbef07f226bf9fa53f9c473cd4154bd3d87a4bfcfdf783f90b6f7f3f408b4148b1275ad1ad49e33505023f30408d4148b1275ad1ad5d034ca7b29f07226d61634f53224092b6b9ac1c8558d520a4b6c2ad617b5a54251f01317aded07f66a281b0dae053fad0321aa49d13fda992a49685340c8a6adca7e28104416e277fb521aeba0bc8b1e632586d975765c53facd8f7e8cff4a506ea5531149d4ffda98ca39282a117a7b0f49580b6f2e05c0b814dc394761986d975765c53ec497ca589d34d1f43aeba0c41a4c7a98f33a69a3fdf9a68fa1d75d0620d263d4c79a68fbed00177fe8d48e62b1d3cd1f46a4731581f734bf46a473158f058ebfa352398ac0ebaa6faf963e7efb4005defa1d75d0620d263d4c20d35459162f924e3aa62fdf782367efb4005dd408a4148b4a549275906497f83a8f517408a4148b4a549275a93c85f86a87dcd30d25f408a4148b4a549275ad416cf023f31408a4148b4a549275a42a13f8690e4b692d49f50929bd9abfa5242cb40d25fa523b3e94f684c9f518b2d4b70ddf45abefb4005df4086aec31ec327d785b6007d286f",
+    "first_settings_frame_hex": "000018040000000000000100010000000200000000000400600000000600040000"
+  },
+  "schema_version": 1,
+  "session_id": "b48f93e7-d5a7-42cd-8511-53d1b6607c46",
+  "source": {
+    "navigator": {
+      "deviceMemory": 8,
+      "hardwareConcurrency": 3,
+      "language": "en-US",
+      "languages": [
+        "en-US",
+        "en"
+      ],
+      "vendor": "Google Inc."
+    },
+    "report_present": true,
+    "ua_client_hints": {
+      "architecture": "arm",
+      "bitness": "64",
+      "brands": [
+        {
+          "brand": "Chromium",
+          "version": "158"
+        },
+        {
+          "brand": "Not.A/Brand",
+          "version": "24"
+        },
+        {
+          "brand": "Google Chrome",
+          "version": "158"
+        }
+      ],
+      "fullVersionList": [
+        {
+          "brand": "Chromium",
+          "version": "158.0.8127.89"
+        },
+        {
+          "brand": "Not.A/Brand",
+          "version": "24.0.0.0"
+        },
+        {
+          "brand": "Google Chrome",
+          "version": "158.0.8127.89"
+        }
+      ],
+      "mobile": false,
+      "model": "",
+      "platform": "macOS",
+      "platformVersion": "15.8.2"
+    },
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+  },
+  "tls": {
+    "alpn": {
+      "list": [
+        "h2",
+        "http/1.1"
+      ]
+    },
+    "alpn_selected": "h2",
+    "application_settings_present": true,
+    "canonical_conn": "0002",
+    "cert_compression_algorithms": {
+      "list": [
+        2
+      ],
+      "list_named": [
+        "brotli"
+      ]
+    },
+    "ciphers": {
+      "grease_positions": [
+        0
+      ],
+      "list": [
+        "0xfafa",
+        "0x1301",
+        "0x1302",
+        "0x1303",
+        "0xc02b",
+        "0xc02f",
+        "0xc02c",
+        "0xc030",
+        "0xcca9",
+        "0xcca8",
+        "0xc013",
+        "0xc014",
+        "0x009c",
+        "0x009d",
+        "0x002f",
+        "0x0035"
+      ],
+      "list_named": [
+        "unknown_0xfafa",
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256",
+        "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+        "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+        "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+        "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+        "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+        "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+        "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+        "TLS_RSA_WITH_AES_128_GCM_SHA256",
+        "TLS_RSA_WITH_AES_256_GCM_SHA384",
+        "TLS_RSA_WITH_AES_128_CBC_SHA",
+        "TLS_RSA_WITH_AES_256_CBC_SHA"
+      ]
+    },
+    "client_hello_version": "0x0303",
+    "compress_certificate_present": true,
+    "ec_point_formats": {
+      "list": [
+        0
+      ]
+    },
+    "encrypted_client_hello_present": true,
+    "extended_master_secret_present": true,
+    "extensions": {
+      "grease_positions": [
+        0,
+        18
+      ],
+      "list": [
+        "0x0a0a",
+        "0x0012",
+        "0xca34",
+        "0x0023",
+        "0xff01",
+        "0x000a",
+        "0x000d",
+        "0x002b",
+        "0x0010",
+        "0xfe0d",
+        "0x000b",
+        "0x0000",
+        "0x0017",
+        "0x0005",
+        "0x0033",
+        "0x002d",
+        "0x001b",
+        "0x44cd",
+        "0x4a4a"
+      ],
+      "list_named": [
+        "unknown_0x0a0a",
+        "signed_certificate_timestamp",
+        "unknown_0xca34",
+        "session_ticket",
+        "renegotiation_info",
+        "supported_groups",
+        "signature_algorithms",
+        "supported_versions",
+        "application_layer_protocol_negotiation",
+        "encrypted_client_hello",
+        "ec_point_formats",
+        "server_name",
+        "extended_master_secret",
+        "status_request",
+        "key_share",
+        "psk_key_exchange_modes",
+        "compress_certificate",
+        "application_settings",
+        "unknown_0x4a4a"
+      ],
+      "order": "permuted",
+      "permuted_seen_orders": 1
+    },
+    "key_share_groups": {
+      "grease_positions": [
+        0
+      ],
+      "list": [
+        "0xdada",
+        "0x11ec",
+        "0x001d"
+      ],
+      "list_named": [
+        "unknown_0xdada",
+        "X25519MLKEM768",
+        "x25519"
+      ]
+    },
+    "negotiated_version": "TLSv1.3",
+    "padding_present": false,
+    "psk_key_exchange_modes": {
+      "list": [
+        1
+      ]
+    },
+    "record_size_limit": null,
+    "record_version": "0x0301",
+    "renegotiation_info_present": true,
+    "session_ticket_present": true,
+    "signature_algorithms": {
+      "list": [
+        "0xeaea",
+        "0x0904",
+        "0x0905",
+        "0x0906",
+        "0x0403",
+        "0x0804",
+        "0x0401",
+        "0x0503",
+        "0x0805",
+        "0x0501",
+        "0x0806",
+        "0x0601"
+      ],
+      "list_named": [
+        "unknown_0xeaea",
+        "unknown_0x0904",
+        "unknown_0x0905",
+        "unknown_0x0906",
+        "ecdsa_secp256r1_sha256",
+        "rsa_pss_rsae_sha256",
+        "rsa_pkcs1_sha256",
+        "ecdsa_secp384r1_sha384",
+        "rsa_pss_rsae_sha384",
+        "rsa_pkcs1_sha384",
+        "rsa_pss_rsae_sha512",
+        "rsa_pkcs1_sha512"
+      ]
+    },
+    "sni": "capture.localhost",
+    "supported_groups": {
+      "grease_positions": [
+        0
+      ],
+      "list": [
+        "0xdada",
+        "0x11ec",
+        "0x001d",
+        "0x0017",
+        "0x0018"
+      ],
+      "list_named": [
+        "unknown_0xdada",
+        "X25519MLKEM768",
+        "x25519",
+        "secp256r1",
+        "secp384r1"
+      ]
+    },
+    "supported_versions": {
+      "grease_positions": [
+        0
+      ],
+      "list": [
+        "0xcaca",
+        "0x0304",
+        "0x0303"
+      ]
+    }
+  }
+}
