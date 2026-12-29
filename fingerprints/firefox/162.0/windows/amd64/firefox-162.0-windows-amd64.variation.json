@@ -3,9 +3,9 @@
     "extension_types_differ_unexpectedly:0x001b,0x0023"
   ],
   "canonical_conn": "0002",
-  "conn_count": 4,
+  "conn_count": 5,
   "schema_version": 1,
-  "session_id": "b16121d8-4a6a-4711-b94e-366943cf050d",
+  "session_id": "050eeef1-b5fa-467a-9b6c-1c0f4bfa1b40",
   "stable": [
     "ciphers_multiset",
     "supported_groups",
