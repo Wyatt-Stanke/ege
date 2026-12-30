@@ -3,7 +3,7 @@
   "canonical_conn": "0007",
   "conn_count": 1,
   "schema_version": 1,
-  "session_id": "b9835ad3-64c1-484f-b3b1-704858668026",
+  "session_id": "b7b854ce-d39b-42eb-8bc1-03c3c1c3a3d8",
   "stable": [
     "ciphers_multiset",
     "extensions_set",
