@@ -5,7 +5,7 @@
   "canonical_conn": "0002",
   "conn_count": 4,
   "schema_version": 1,
-  "session_id": "2902a8dc-31e7-463f-bbe4-4c4d03dd6017",
+  "session_id": "588736e6-2b4a-422e-b59c-7bc05efe3aa5",
   "stable": [
     "ciphers_multiset",
     "supported_groups",
